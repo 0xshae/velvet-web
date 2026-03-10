@@ -14,12 +14,20 @@ export default function Home() {
             <span className="font-bold text-xl tracking-tight">Velvet</span>
             <div className="w-2 h-2 rounded-full bg-blue-600 shadow-[0_0_10px_rgba(37,99,235,0.8)] group-hover:shadow-[0_0_15px_rgba(37,99,235,1)] transition-shadow" />
           </Link>
-          <Link
-            href="https://velvet-seven-delta.vercel.app/"
-            className="text-sm font-medium text-gray-300 hover:text-white transition-colors bg-white/5 hover:bg-white/10 px-4 py-2 rounded-full border border-white/10"
-          >
-            Open App
-          </Link>
+          <div className="flex items-center gap-6">
+            <Link
+              href="/manifesto"
+              className="text-sm font-medium text-gray-400 hover:text-white transition-colors"
+            >
+              Manifesto
+            </Link>
+            <Link
+              href="https://velvet-seven-delta.vercel.app/"
+              className="text-sm font-medium text-gray-300 hover:text-white transition-colors bg-white/5 hover:bg-white/10 px-4 py-2 rounded-full border border-white/10"
+            >
+              Open App
+            </Link>
+          </div>
         </div>
       </nav>
 
@@ -128,9 +136,15 @@ export default function Home() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-white/5 py-8 mt-12 bg-black/20">
-        <div className="max-w-7xl mx-auto px-6 flex flex-col items-center justify-center">
-          <p className="text-gray-500 text-sm tracking-wide font-medium">
+      <footer className="border-t border-white/5 py-12 mt-12 bg-black/20">
+        <div className="max-w-7xl mx-auto px-6 flex flex-col items-center justify-center gap-6">
+          <Link
+            href="/manifesto"
+            className="text-sm font-medium text-gray-400 hover:text-white transition-colors hover:underline underline-offset-4"
+          >
+            Read the Manifesto
+          </Link>
+          <p className="text-gray-600 text-sm tracking-wide font-medium">
             Built for Base Batches 003.
           </p>
         </div>
