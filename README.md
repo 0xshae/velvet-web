@@ -39,4 +39,4 @@ npm i -g vercel
 vercel
 ```
 
-The production demo environment is currently live at: [Velvet Demo (Vercel)](https://velvet-ewlbh3piv-0xshaes-projects.vercel.app/)
+The production demo environment is currently live at: [Velvet Demo (Vercel)](https://velvet-seven-delta.vercel.app/)
